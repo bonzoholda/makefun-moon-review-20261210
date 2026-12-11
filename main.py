@@ -1,19 +1,17 @@
 """One Line: The Moon's Review of Earth — make.fun bounty entry.
 
-Writes one line of text to /output/entry.txt (140 characters max, UTF-8).
+Writes a single line in the Moon's voice to /output/entry.txt (UTF-8, max 140 chars).
 """
 
 import os
 
-ENTRY = (
-    "Four billion years of tides, and the species that finally looked back still argues about whether I'm following them home."
-)
+REVIEW = "Four billion years pulling tides, and the species that finally looked back up still argues over whether I follow them home."
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8") as out:
+        out.write(REVIEW)
 
 
 if __name__ == "__main__":
